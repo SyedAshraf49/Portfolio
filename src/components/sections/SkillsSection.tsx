@@ -10,10 +10,10 @@ const CATEGORY_COLORS = {
   frontend: { bg: '#075f7c', text: '#f0fbff', border: '#62d9e6' },
   backend: { bg: '#0f766e', text: '#effffb', border: '#55d8b7' },
   database: { bg: '#1e40af', text: '#f1f6ff', border: '#8cc6ff' },
-  ml: { bg: '#76520f', text: '#fff5d6', border: '#ffd166' },
   cloud: { bg: '#155e75', text: '#ecfeff', border: '#67e8f9' },
   tool: { bg: '#264b91', text: '#eff4ff', border: '#a9baff' },
   concept: { bg: '#6f531b', text: '#fff4d1', border: '#ffc857' },
+  support: { bg: '#0e7490', text: '#ecfeff', border: '#67e8f9' },
 };
 
 const CATEGORY_LABELS = {
@@ -21,10 +21,10 @@ const CATEGORY_LABELS = {
   frontend: 'Frontend',
   backend: 'Backend',
   database: 'Databases',
-  ml: 'ML & Data',
   cloud: 'Cloud',
   tool: 'Tools',
   concept: 'Concepts',
+  support: 'Support Skills',
 };
 
 // Project data

@@ -25,64 +25,31 @@ CGPA: 8.44 / 10.0
 
 ---
 
-## 🛠️ Technology Stack
+## 🛠️ Skills
 
-### Languages & Frameworks
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+### Languages
+Python · JavaScript · TypeScript · Java
 
-### ML & Data Science
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Transformers](https://img.shields.io/badge/HuggingFace-FFD100?style=for-the-badge&logo=huggingface&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+### Frontend
+React 18 · HTML5 · CSS3
 
-### Frontend & Styling
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34C26?style=for-the-badge&logo=html5&logoColor=white)
+### Backend
+Flask · Flask-CORS · REST API Design · Node.js
 
-### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+### Databases
+MySQL · MongoDB
 
----
+### Cloud
+AWS · EC2 · S3 · IAM · Lambda · RDS
 
-## 💼 Skills Breakdown
+### Tools
+Git · GitHub · Render · Vercel · VS Code · Linux · MS Office · GitHub Copilot · ChatGPT · Claude Code
 
-### Machine Learning & AI
-- Natural Language Processing (NLP)
-- Toxicity Detection & Content Moderation
-- Sentiment Analysis
-- Computer Vision
-- Model Fine-tuning
-- PyTorch, scikit-learn, Transformers
+### Concepts
+OOP · Data Structures & Algorithms · SDLC
 
-### Backend Development
-- Python, Flask, RESTful APIs
-- Microservices Architecture
-- CORS & API Integration
-- Database Design & Optimization
-- System Monitoring & Logging
-
-### Frontend Development
-- React 18, TypeScript
-- Responsive Web Design
-- Single Page Applications (SPA)
-- Tailwind CSS, Framer Motion
-- UI/UX Implementation
-
-### DevOps & Systems
-- CLI Design & Implementation
-- Windows Automation
-- Production Deployment
-- Testing & End-to-End Testing
-- Documentation & Code Quality
+### Support Skills
+Windows troubleshooting · OS installation · Networking basics (TCP/IP, DNS, DHCP) · Ticketing & SLA awareness · Remote support · Documentation / Knowledge base · ITIL basics
 
 ---
 
