@@ -1,6 +1,7 @@
 import { Brain, Code2, LayoutGrid, Shield, Terminal } from 'lucide-react';
 
 export const CONTACT_EMAIL = 'galladeashraf@gmail.com';
+export const PROFILE_HEADLINE = 'IT Support / Service Desk Analyst | B.Sc. Computer Science | Junior Software Developer';
 
 export const SOCIAL_LINKS = [
   {

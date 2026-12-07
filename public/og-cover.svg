@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Syed Ashraf portfolio preview">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Syed Ashraf S.N: IT Support / Service Desk Analyst | B.Sc. Computer Science | Junior Software Developer">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#020617" />
@@ -24,15 +24,16 @@
 
   <rect x="100" y="100" width="1000" height="430" rx="28" fill="#020617" fill-opacity="0.5" stroke="#38bdf8" stroke-opacity="0.35" />
 
-  <text x="150" y="255" fill="#e2e8f0" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="68" font-weight="700">
+  <text x="150" y="235" fill="#e2e8f0" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="68" font-weight="700">
     Syed Ashraf S.N
   </text>
 
-  <text x="150" y="320" fill="#bae6fd" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="30" font-weight="500">
-    Software Developer | Full-Stack Developer and Tech Enthusiast
+  <text x="150" y="300" fill="#bae6fd" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="26" font-weight="500">
+    <tspan x="150" dy="0">IT Support / Service Desk Analyst |</tspan>
+    <tspan x="150" dy="38">B.Sc. Computer Science | Junior Software Developer</tspan>
   </text>
 
-  <g transform="translate(150 385)">
+  <g transform="translate(150 400)">
     <rect x="0" y="0" width="220" height="52" rx="26" fill="#155e75" fill-opacity="0.4" stroke="#22d3ee" stroke-opacity="0.65" />
     <text x="32" y="33" fill="#cffafe" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="22" font-weight="600">Portfolio</text>
   </g>

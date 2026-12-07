@@ -22,7 +22,7 @@ import { Footer } from '@/components/layout/Footer';
 import { SkipLink } from '@/components/accessibility';
 
 // Constants
-import { NAVIGATION_ITEMS } from '@/constants/data';
+import { NAVIGATION_ITEMS, PROFILE_HEADLINE } from '@/constants/data';
 
 export default function App() {
   // Initialize theme system
@@ -49,10 +49,10 @@ export default function App() {
               <h1 className="portfolio-hero-title text-xs min-[360px]:text-sm sm:text-2xl md:text-4xl font-normal tracking-tight text-[var(--pixel-green)] break-words" style={{ fontFamily: "'Press Start 2P', cursive", textShadow: "2px 2px 0 var(--pixel-cyan), 4px 4px 0 var(--pixel-bg-dark)", lineHeight: "1.8" }}>
                 Syed Ashraf S.N
               </h1>
-              <div className="mt-3 sm:mt-4 flex flex-wrap justify-center gap-2 sm:gap-3">
-                <Badge variant="primary">Software Developer</Badge>
-                <Badge variant="secondary">Full-Stack Developer</Badge>
-                <Badge variant="default">Tech Enthusiast</Badge>
+              <div className="mt-3 sm:mt-4 flex w-full justify-center px-1">
+                <Badge variant="primary" className="mx-auto max-w-full whitespace-normal break-words text-center text-xs sm:text-sm">
+                  {PROFILE_HEADLINE}
+                </Badge>
               </div>
             </div>
             <HeroDock />
@@ -87,9 +87,9 @@ export default function App() {
           <Section id="about" title="About Me">
             <div className="mx-auto max-w-4xl space-y-3 sm:space-y-4 text-center text-xs sm:text-sm md:text-base leading-loose text-[var(--pixel-white)]" style={{ fontFamily: "'Press Start 2P', cursive", lineHeight: "2" }}>
               <p>
-                I'm <strong className="text-[var(--pixel-green)]">Syed Ashraf</strong>, a passionate developer
-                building intelligent, production-ready applications at the intersection of machine
-                learning, backend systems, and user experience.
+                I'm <strong className="text-[var(--pixel-green)]">Syed Ashraf</strong>, an IT Support / Service Desk Analyst
+                with a B.Sc. in Computer Science and a focus on junior software development. I troubleshoot technical
+                issues and build practical, user-focused applications.
               </p>
               <p>
                 My work spans AI/ML safety tooling, system utilities, and intelligent prediction
@@ -105,7 +105,7 @@ export default function App() {
           {/* Education Section */}
           <Section id="education" title="Education">
             <p className="text-center text-xs sm:text-sm md:text-base leading-loose text-[var(--pixel-white)]" style={{ fontFamily: "'Press Start 2P', cursive", lineHeight: "2" }}>
-              <strong className="text-[var(--pixel-green)]">BSc Computer Science</strong>
+              <strong className="text-[var(--pixel-green)]">B.Sc. Computer Science</strong>
               <br className="sm:hidden" />
               <span className="hidden sm:inline"> — </span>
               Graduated 2026

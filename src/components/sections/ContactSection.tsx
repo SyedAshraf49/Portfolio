@@ -2,7 +2,7 @@ import React from 'react';
 import { Download } from 'lucide-react';
 import { useContactForm } from '@/hooks/useContactForm';
 import { Section, Input, Textarea, Button, Badge } from '../common';
-import { CONTACT_EMAIL } from '@/constants/data';
+import { CONTACT_EMAIL, PROFILE_HEADLINE } from '@/constants/data';
 import { ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 
@@ -35,10 +35,10 @@ export const ContactSection: React.FC = () => {
             </p>
           </div>
 
-          <div className="flex flex-wrap items-center justify-center gap-3">
-            <Badge variant="primary">Software Developer</Badge>
-            <Badge variant="secondary">Full Stack</Badge>
-            <Badge variant="default">Tech Enthusiast</Badge>
+          <div className="flex w-full items-center justify-center">
+            <Badge variant="primary" className="mx-auto max-w-full whitespace-normal break-words text-center text-xs sm:text-sm">
+              {PROFILE_HEADLINE}
+            </Badge>
           </div>
 
           <div className="flex items-center justify-center">

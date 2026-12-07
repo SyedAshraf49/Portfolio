@@ -1,31 +1,29 @@
 # Hi, I'm Syed Ashraf 
-### A Developer in the making | Exploring AI, ML & Backend Systems
+### IT Support / Service Desk Analyst | B.Sc. Computer Science | Junior Software Developer
 
-I'm a passionate full-stack developer and AI/ML enthusiast exploring the intersection of intelligent systems, production-grade backends, and beautiful, responsive frontends. I love building solutions that are not just powerful, but responsible and user-centric.
+I'm a Computer Science graduate focused on user-centered IT support and practical software development. I troubleshoot technical issues and build applications that are useful, responsible, and easy to use.
 
 ---
 
 ## 🎯 About Me
 
-I'm a **Software Developer | Full-Stack Developer and Tech Enthusiast** driven by curiosity and a love for solving real-world problems through code. My work spans across multiple domains:
+My work combines hands-on technical support with software projects across several domains:
 
 - **🧠 AI/ML & Safety**: Building toxicity detection systems, sentiment analysis pipelines, and content moderation tools with a focus on responsible AI
 - **🔧 Backend Systems**: Designing microservices, RESTful APIs, and robust data pipelines using Python and Flask
 - **🎨 Frontend Development**: Creating intuitive, responsive user interfaces with React, TypeScript, and modern CSS
 - **⚙️ DevOps & Systems**: Automating deployments, system monitoring, and building developer-friendly CLIs
 
-Currently **open to work** focusing on AI safety, Machine Learning, and Backend Systems.
+Currently **open to work** in IT support, service desk, and junior software development roles.
 
 📄 **[Download My Resume](public/resume/asher-resume.pdf)**
 
 ## 🎓 Education
 
-**BSc Computer Science** — Graduated 2026  
+**B.Sc. Computer Science** — Graduated 2026
 CGPA: 8.44 / 10.0
 
 ---
-
-## 🛠️ Technology Stack
 
 ## 🛠️ Technology Stack
 
