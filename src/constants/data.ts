@@ -372,10 +372,10 @@ export const EXPERIENCE_DATA = [
     location: 'Nandanam, Chennai',
     period: 'Jan 2026 to Feb 2026',
     highlights: [
-      'Designed and developed a staff management dashboard for the IT Wing serving 200+ employees, reducing manual data access time by ~30% through streamlined UI and optimized data retrieval.',
-      'Implemented secure authentication with Role-Based Access Control (RBAC), improving access security by ~40% and enforcing department-level data segregation across the organization.',
-      'Optimized backend validation logic and input sanitization, reducing unauthorized access attempts and data entry errors by ~25%.',
-      'Gained hands-on exposure to enterprise-grade government IT infrastructure, security compliance protocols, and production deployment standards.',
+      'Built a web dashboard for managing contractor records, bill tracking, and Electronic Performance Bank Guarantee (EPBG) information using Flask, PostgreSQL, and vanilla JavaScript.',
+      'Implemented role-based access controls with server-side checks: authenticated users can view records, while admin users can save data across the dashboard modules.',
+      'Added document-attachment support, an email OTP password-reset flow, and light/dark theme options.',
+      'Configured the application for Render deployment, with Gunicorn serving the Flask backend and PostgreSQL for persistent data.',
     ],
   },
   {
