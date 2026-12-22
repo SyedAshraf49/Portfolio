@@ -21,7 +21,7 @@ Currently **open to work** in IT support, service desk, and junior software deve
 ## 🎓 Education
 
 **B.Sc. Computer Science** — Graduated 2026
-CGPA: 8.44 / 10.0
+CGPA: 8.03 / 10.0
 
 ---
 

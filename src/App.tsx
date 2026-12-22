@@ -110,7 +110,7 @@ export default function App() {
               <span className="hidden sm:inline"> — </span>
               Graduated 2026
               <br />
-              <span className="text-[var(--pixel-cyan)]">CGPA: 8.44 / 10.0</span>
+              <span className="text-[var(--pixel-cyan)]">CGPA: 8.03 / 10.0</span>
             </p>
           </Section>
 
